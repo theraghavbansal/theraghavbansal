@@ -35,12 +35,14 @@
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="48" alt="C" /></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48" alt="C++" /></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" /></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" /></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /></td>
   </tr>
   <tr>
     <td align="center"><sub><b>C</b></sub></td>
     <td align="center"><sub><b>C++</b></sub></td>
     <td align="center"><sub><b>JavaScript</b></sub></td>
+    <td align="center"><sub><b>TypeScript</b></sub></td>
     <td align="center"><sub><b>Python</b></sub></td>
   </tr>
 </table>
@@ -128,10 +130,12 @@
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=theraghavbansal&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=theraghavbansal&theme=tokyo-night&hide_border=true"
+    alt="Raghav's GitHub Activity Graph"
+    width="100%"
+  />
 </p>
-
----
 
 ## 🌟 Beyond Coding
 
